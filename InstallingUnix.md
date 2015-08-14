@@ -26,6 +26,7 @@ When installing using [Cygwin](http://www.cygwin.com) on Windows, you'll need th
   * libpcre0
   * libpcre-devel
   * gettext-devel (if running a translated copy)
+
 ## Overview ##
 
 This is a brief overview of how to install PennMUSH on Unix, or in Unix-like environments (like [Cygwin](http://www.cygwin.com) or Mingw on Windows). More detailed instructions are below.
