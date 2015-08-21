@@ -1,5 +1,7 @@
 This file explains how to upgrade to a new version of PennMUSH.
 
+**Note:** If you're trying to move an existing PennMUSH from SVN / downloads to GIT, see the page on [Getting PennMUSH from GIT](https://github.com/pennmush/pennmush/wiki/Get-PennMUSH-from-GIT).
+
 There are three basic upgrade situations:
   1. You're running a stock ("vanilla") PennMUSH server of some version and you want to upgrade to a later version
   1. You've hacked your server source code a little bit here and there (adding a flag, for example). Hacks to the `*`local.c files don't count as hacks, as they're easy to handle.
