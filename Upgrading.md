@@ -4,7 +4,7 @@ This file explains how to upgrade to a new version of PennMUSH.
 
 There are three basic upgrade situations:
   1. You're running a stock ("vanilla") PennMUSH server of some version and you want to upgrade to a later version
-  1. You've hacked your server source code a little bit here and there (adding a flag, for example). Hacks to the `*`local.c files don't count as hacks, as they're easy to handle.
+  1. You've hacked your server source code a little bit here and there (adding a flag, for example). Hacks to the \*local.c files don't count as hacks, as they're easy to handle.
   1. You've hacked your server source code a lot.
 
 The PennMUSH developers actually only support situation A, but we'll give some useful tips for B and C here, too.
@@ -39,7 +39,7 @@ Up until 1.8.2p5, all PennMUSH installs unpacked into a directory called `pennmu
 
 All of the steps below should be taken before running ./configure for the new version:
 
-### options.h and game/`*`.cnf ###
+### options.h and game/\*.cnf ###
 
 You can copy the options.h file and game/mush.cnf file from your old version to the new version. The `make update` command (run after configure) will compare your files with the newly distributed ones and tell you about options that have been added or removed. If you have any options defined that the new version doesn't recognize, you'll be asked if you want to retain them (which is safe).
 
@@ -48,10 +48,10 @@ If your mush.cnf file is called something else, copy it to mush.cnf in pennmush/
 If you've modified the restart script, you'll have to decide if your modified script is still appropriate, or modify a copy of the distributed game/restart script as you like it. it is highly recommended that you copy restart to a second file, called something
 like restart.local, and modify and use it instead of the stock restart script to reduce conflicts when patching.
 
-You can also copy your old game/access.cnf, game/names.cnf, and game/txt/`*`.txt files into the appropriate locations. You may wish to do the same thing for game/restrict.cnf and game/alias.cnf, but you should compare them to the new versions, as restrictions and aliases that may formerly have been compiled into the server may now be
+You can also copy your old game/access.cnf, game/names.cnf, and game/txt/\*.txt files into the appropriate locations. You may wish to do the same thing for game/restrict.cnf and game/alias.cnf, but you should compare them to the new versions, as restrictions and aliases that may formerly have been compiled into the server may now be
 specified in the .cnf files instead.
 
-### src/`*`local.c ###
+### src/\*local.c ###
 
 You should copy local.c, cmdlocal.c, and funlocal.c from oldpenn/src to pennmush/src if you want to retain this local code. Of course, it may not still work, but it's quite likely that it will. If you don't have any such code, you can skip this step.
 
