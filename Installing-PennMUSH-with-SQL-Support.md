@@ -1,5 +1,3 @@
-# Installing PennMUSH with SQL Support #
-
 As of version 1.7.7p32, PennMUSH includes functions and commands that can access SQL databases. Currently, the following databases are supported:
 
   * MySQL
