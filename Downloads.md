@@ -1,21 +1,7 @@
 # New Downloads #
-Since 2014, it's no longer possible to add new files for downloading from Google Code, so you can find the latest version of PennMUSH on the [PennMUSH Download page](http://download.pennmush.org/). Except for pre-compiled Windows binaries; the latest one of those is here, because Intrevis hasn't updated it in forever. Shame on you.
+You can download the PennMUSH source code, as well as patchfiles for updating existing installations, from the [PennMUSH Source Download page](http://download.pennmush.org/Source/).
 
-## Old Downloads ##
-Use the links below to view PennMUSH downloads. If you're starting a new PennMUSH installation, you should download either the source code, or Windows executable, for the latest version. If you have an existing PennMUSH installation, you must patch from your current version to each subsequent version, until you're at the latest patchlevel. (If there are many patchlevels between your current game and the latest, you may find it easier to just download the latest version, and copy your database and other important files over.)
+Some pre-compiled binaries for [MS Windows](http://download.pennmush.org/Win32Binaries/) are also available, though aren't always totally up-to-date.
 
-| **_File Types / Versions_** | _All Files_ |  _Source Code Tarball_ | _Patch_ | _Windows Executable_ |
-|:----------------------------|:------------|:-----------------------|:--------|:---------------------|
-| **Latest Patchlevel**   | [View](http://code.google.com/p/pennmush/downloads/list?can=3) | [View](http://code.google.com/p/pennmush/downloads/list?can=3&q=Type%3ASource) | [View](http://code.google.com/p/pennmush/downloads/list?can=3&q=Type%3APatch) | [View](http://code.google.com/p/pennmush/downloads/list?can=3&q=Type%3AExecutable+OpSys%3AWindows) |
-| **All 1.8.5 Downloads** | [View](http://code.google.com/p/pennmush/downloads/list?can=1&q=Version%3A1.8.5) | [View](http://code.google.com/p/pennmush/downloads/list?can=1&q=Version%3A1.8.5+Type%3ASource) | [View](http://code.google.com/p/pennmush/downloads/list?can=1&q=Version%3A1.8.5+Type%3APatch) | [View](http://code.google.com/p/pennmush/downloads/list?can=1&q=Version%3A1.8.5+Type%3AExecutable+OpSys%3AWindows) |
-| **All 1.8.4 Downloads** | [View](http://code.google.com/p/pennmush/downloads/list?can=1&q=Version%3A1.8.4) | [View](http://code.google.com/p/pennmush/downloads/list?can=1&q=Version%3A1.8.4+Type%3ASource) | [View](http://code.google.com/p/pennmush/downloads/list?can=1&q=Version%3A1.8.4+Type%3APatch) | [View](http://code.google.com/p/pennmush/downloads/list?can=1&q=Version%3A1.8.4+Type%3AExecutable+OpSys%3AWindows) |
-| **All Versions**        | [View](http://code.google.com/p/pennmush/downloads/list?can=1) | [View](http://code.google.com/p/pennmush/downloads/list?can=1&q=Type%3ASource) | [View](http://code.google.com/p/pennmush/downloads/list?can=1&q=Type%3APatch) | [View](http://code.google.com/p/pennmush/downloads/list?can=1&q=Type%3AExecutable+OpSys%3AWindows) |
+You can also get [PennMUSH from GIT](https://github.com/pennmush/pennmush/wiki/PennMUSH-from-GIT) for easier updating and instant access to the latest bleeding-edge changes.
 
-
----
-
-You can also check out the latest updates to PennMUSH directly from our [SVN repository](http://code.google.com/p/pennmush/source/checkout). This includes changes since the last official release. While it should be relatively stable, it's usually less tested than the official releases.
-
----
-
-You can also view a list of [Contrib Patches](http://code.google.com/p/pennmush/issues/list?can=1&q=label%3AContrib). These are submissions which did not make it into vanilla PennMUSH, but which have patches that you may want to use on or modify for your own game. **Note:** These patches may contain bugs, and may not apply cleanly to recent versions of PennMUSH. We recommend that you backup your data first, and read through both the tickets and the code in the patches carefully before applying.
