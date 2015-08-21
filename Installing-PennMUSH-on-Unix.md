@@ -1,4 +1,4 @@
-This page contains instructions for installing a new copy of PennMUSH in Unix (or under Cygwin/Mingw on Windows). If you're [upgrading an existing installation](https://github.com/pennmush/pennmush/wiki/Upgrading), or [compiling with MSVC++/MS VS.NET on Windows](InstallingWindows.md), see the relevant pages for more info.
+This page contains instructions for installing a new copy of PennMUSH in Unix (or under Cygwin/Mingw on Windows). If you're [upgrading an existing installation](https://github.com/pennmush/pennmush/wiki/Upgrading), or [compiling with MSVC++/MS VS.NET on Windows](https://github.com/pennmush/pennmush/wiki/Installing-PennMUSH-on-Windows), see the relevant pages for more info.
 
 ## Requirements ##
 
