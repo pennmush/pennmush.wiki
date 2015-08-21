@@ -1,5 +1,4 @@
-# Installing PennMUSH on Unix #
-This page contains instructions for installing a new copy of PennMUSH in Unix (or under Cygwin/Mingw on Windows). If you're [upgrading an existing installation](Upgrading.md), or [compiling with MSVC++/MS VS.NET on Windows](InstallingWindows.md), see the relevant pages for more info.
+This page contains instructions for installing a new copy of PennMUSH in Unix (or under Cygwin/Mingw on Windows). If you're [upgrading an existing installation](https://github.com/pennmush/pennmush/wiki/Upgrading), or [compiling with MSVC++/MS VS.NET on Windows](InstallingWindows.md), see the relevant pages for more info.
 
 ## Requirements ##
 
@@ -26,50 +25,52 @@ When installing using [Cygwin](http://www.cygwin.com) on Windows, you'll need th
   * libpcre0
   * libpcre-devel
   * gettext-devel (if running a translated copy)
+  * git (if you want to [Install PennMUSH from GIT](https://github.com/pennmush/pennmush/wiki/Get-PennMUSH-from-GIT))
 
 ## Overview ##
 
 This is a brief overview of how to install PennMUSH on Unix, or in Unix-like environments (like [Cygwin](http://www.cygwin.com) or Mingw on Windows). More detailed instructions are below.
 
-  1. [Download PennMUSH](Downloads.md), extract the archive, and cd to the new PennMUSH directory
+  1. [Download PennMUSH](https://github.com/pennmush/pennmush/wiki/Downloads)and extract the archive, or [Clone PennMUSH's GIT repository](https://github.com/pennmush/pennmush/wiki/Get-PennMUSH-from-GIT)
+  1. cd to the new PennMUSH directory
   1. Run `./configure` or some variant
     * Under Cygwin, use `./configure --disable-info_slave --disable-ipv6`
   1. Run `make update`, to build options.h and copy the .cnf option files
   1. Run `make install`
-  1. [Set the MUSH options in mush.cnf](SetupOptions.md)
+  1. Set the MUSH options in mush.cnf
   1. Edit the `GAMEDIR` line in the restart script, if necessary
 
 
 ## Detailed Instructions ##
 
-  1. [Download PennMUSH](Downloads.md). On most linux systems you can do this with wget, for instance:
-```
- wget http://download.pennmush.org/Source/pennmush-1.8.5p6.tar.gz
-```
-You can also check out the latest source from [SVN](http://code.google.com/p/pennmush/source/checkout).
-  1. Extract the archive, and cd to the new directory. For example:
-```
- tar xfz pennmush-1.8.5p6.tar.gz
- cd pennmush-1.8.5p6
-```
+and extract the archive, or [Clone PennMUSH's GIT repository](https://github.com/pennmush/pennmush/wiki/Get-PennMUSH-from-GIT)
+  1. [Download PennMUSH](https://github.com/pennmush/pennmush/wiki/Downloads). On most linux systems you can do this with wget, for instance:
+
+    `wget http://download.pennmush.org/Source/pennmush-1.8.5p6.tar.gz`
+
+    You can also check out the latest source from [GIT](https://github.com/pennmush/pennmush/wiki/Get-PennMUSH-from-GIT).
+  1. If you're using a download, not a GIT clone, extract the archive. For example, `tar xfz pennmush-1.8.5p6.tar.gz`
+  1. cd to the new directory: `cd pennmush-1.8.5p6`
   1. Run `./configure`. Some of the most useful/common arguments for configure are:
-    * `--disable-sql`: Don't compile with [SQL support](InstallSql.md).
+    * `--disable-sql`: Don't compile with [SQL support](https://github.com/pennmush/pennmush/wiki/InstallingSql).
     * `--disable-nsl`: Turn of translation if you don't need it.
     * `--disable-info_slave`: Don't use an external process to do hostname lookups. This option is required on Windows.
     * `--help`: See all options.
-> > Environment variables to customize search paths:
-```
- CPPFLAGS=-I/path/to/extra/headers
- LDFLAGS=-L/path/to/extra/libraries
- CFLAGS=-Optimization and -Warning options.
 
- VAR=arg ... ./configure
-```
-> > See hints/your-os.txt and hints/your-processor if present for more details and system-specific help, and [Installing with SQL Support](InstallingSql.md) for help with detecting an SQL server.
+> > Environment variables to customize search paths:
+
+   CPPFLAGS=-I/path/to/extra/headers
+   LDFLAGS=-L/path/to/extra/libraries
+   CFLAGS=-Optimization and -Warning options.
+    
+    VAR=arg ... ./configure
+
+
+> > See hints/your-os.txt and hints/your-processor if present for more details and system-specific help, and [Installing with SQL Support](https://github.com/pennmush/pennmush/wiki/InstallingSql) for help with detecting an SQL server.
   1. Run `make update`.
     * If `make update` doesn't work on your system, you can manually copy options.h.dist to options.h, and alter these options as needed. Also, copy all the game/`*`cnf.dst files to game/`*`.cnf
-  1. Do a `make install`. This will build all the necessary files, and set up some symbolic links for the restart script.  You will probably receive a few compilation warnings, which can generally be ignored.
-  1. [Set the MUSH options in mush.cnf](SetupOptions.md)
+  1. Do a `make install`. This will build all the necessary files, and set up some symbolic links for the restart script.  You may receive a few compilation warnings, which can generally be ignored.
+  1. Set the MUSH options in mush.cnf
 
 You should then be able to restart the game, with
 ```
