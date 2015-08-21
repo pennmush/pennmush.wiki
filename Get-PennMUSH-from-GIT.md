@@ -16,7 +16,16 @@ GIT is the version control system used by the PennMUSH developers for tracking c
 
   * You can get our latest features without having to wait for Raevnos to package up a release and patchfiles!
 
-# Process #
+## New Games ##
+Starting a new game using a copy of PennMUSH from GIT is simple:
+
+  1. Check out a copy of PennMUSH: `git clone https://github.com/pennmush/pennmush.git pennmush-git`
+  1. Build and compile the pennmush-git checkout, selecting the options you like: `cd pennmush-git ; ./configure ; make update all install`
+  1. Edit `game/mush.cnf` to set your desired options
+  1. Start the MUSH: `game/restart`
+
+# Existing Games #
+If you have an existing game, either using a downloaded copy of PennMUSH or running from the now-defunct Google Code SVN Repository, changing to GIT is quite straight-forward:
 
   1. Start this howto with your shell open to the directory containing your pennmush install. We'll assume your old pennmush directory is named "pennmush"
   1. Back up, just to be safe: `cp -r pennmush pennmush.bak`
@@ -26,7 +35,8 @@ GIT is the version control system used by the PennMUSH developers for tracking c
   1. Copy the data, restart, .cnf and any other files you have created or changed over: `cp pennmush/game/data/* pennmush-git/game/data/ ; cp pennmush/game/*.cnf pennmush/game/restart pennmush-git/game/`
   1. If you have news files or other personalized text files, copy those over. You may want to remove the default files: `rm -rf pennmush-git/game/txt/nws ; cp -r pennmush/game/txt/nws pennmush-git/game/txt/nws`
   1. You may want to rename "pennmush-git" to the same as the old directory: `mv pennmush pennmush-old ; mv pennmush-git pennmush`
-  1. Start the game: `./pennmush/game/restart`
+  1. If you're running from SVN and have hardcode hacks, use `cd pennmush-old;  svn diff > my-hacks.diff` to make a copy, then patch the diff file into the new game.
+  1. Start the new game: `./pennmush/game/restart`
 
 # Updating #
 
@@ -34,7 +44,7 @@ Updating to the latest GIT version is a simple process:
 
   1. cd into your pennmush directory. NOT your src/ or game/ directories, or the update will be incomplete.
   1. Run `git pull` to fetch the latest changes.
-  1. Compile: `make all install`
+  1. Compile: `make all install`. On some occassions, `make` may tell you to re-run `./configure` before running `make`.
   1. Do an @shutdown/reboot! =).
 
 # Hacking #
