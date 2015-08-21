@@ -28,11 +28,11 @@ Your backup storage location is dependent on several factors, including your quo
 
 There is no need to save copies of the PennMUSH source code, compiled files, or temporary files.  Should the need arise you can always download new copies of the latest version.  What you're most interested in are the data files specific to your game.  These are:
 
-  * Your current database.  All of the `*`db.gz files in the game/data directory.  The indb.gz isn't actually the most recent saved db, but it's the most recent one which you successfully started up with, and is good to keep as a double backup.
+  * Your current database.  All of the \*db.gz files in the game/data directory.  The indb.gz isn't actually the most recent saved db, but it's the most recent one which you successfully started up with, and is good to keep as a double backup.
 
-  * Your text files.  All of the `*`.txt files in the game/txt directory.  Note that help.txt, news.txt, and events.txt are built by the code from files in the hlp, nws, and evt subdirectories.  You don't need these three files but if you have modified any of the files in the subdirectories you should copy those as well.
+  * Your text files.  All of the \*.txt files in the game/txt directory.  Note that help.txt, news.txt, and events.txt are built by the code from files in the hlp, nws, and evt subdirectories.  You don't need these three files but if you have modified any of the files in the subdirectories you should copy those as well.
 
-  * Your configuration files.  All of the `*`.cnf files in the game directory.  Possibly options.h and restart but these are easily rebuilt.
+  * Your configuration files.  All of the \*.cnf files in the game directory.  Possibly options.h and restart but these are easily rebuilt.
 
   * (Optional) Your log files.  Contents of the game/log (current) and game/save (previous) directories.
 
