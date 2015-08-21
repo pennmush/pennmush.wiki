@@ -52,7 +52,7 @@ and extract the archive, or [Clone PennMUSH's GIT repository](https://github.com
   1. If you're using a download, not a GIT clone, extract the archive. For example, `tar xfz pennmush-1.8.5p6.tar.gz`
   1. cd to the new directory: `cd pennmush-1.8.5p6`
   1. Run `./configure`. Some of the most useful/common arguments for configure are:
-    * `--disable-sql`: Don't compile with [SQL support](https://github.com/pennmush/pennmush/wiki/InstallingSql).
+    * `--disable-sql`: Don't compile with [SQL support](https://github.com/pennmush/pennmush/wiki/Installing-PennMUSH-with-SQL-Support).
     * `--disable-nsl`: Turn of translation if you don't need it.
     * `--disable-info_slave`: Don't use an external process to do hostname lookups. This option is required on Windows.
     * `--help`: See all options.
@@ -66,7 +66,7 @@ and extract the archive, or [Clone PennMUSH's GIT repository](https://github.com
     VAR=arg ... ./configure
 
 
-> > See hints/your-os.txt and hints/your-processor if present for more details and system-specific help, and [Installing with SQL Support](https://github.com/pennmush/pennmush/wiki/InstallingSql) for help with detecting an SQL server.
+> > See hints/your-os.txt and hints/your-processor if present for more details and system-specific help, and [Installing with SQL Support](https://github.com/pennmush/pennmush/wiki/Installing-PennMUSH-with-SQL-Support) for help with detecting an SQL server.
   1. Run `make update`.
     * If `make update` doesn't work on your system, you can manually copy options.h.dist to options.h, and alter these options as needed. Also, copy all the game/`*`cnf.dst files to game/`*`.cnf
   1. Do a `make install`. This will build all the necessary files, and set up some symbolic links for the restart script.  You may receive a few compilation warnings, which can generally be ignored.
