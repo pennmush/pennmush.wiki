@@ -16,7 +16,7 @@ GIT is the version control system used by the PennMUSH developers for tracking c
 
   * You can get our latest features without having to wait for Raevnos to package up a release and patchfiles!
 
-## New Games ##
+# New Games #
 Starting a new game using a copy of PennMUSH from GIT is simple:
 
   1. Check out a copy of PennMUSH: `git clone https://github.com/pennmush/pennmush.git pennmush-git`
