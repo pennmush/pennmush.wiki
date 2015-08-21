@@ -1,4 +1,4 @@
-**You don't need to do this if you just want to quickly start up a PennMUSH server on a windows machine; Try the most recent binary here:  http://code.google.com/p/pennmush/downloads/list?can=2&q=OpSys%3AWindows**
+**You don't need to do this if you just want to quickly start up a PennMUSH server on a windows machine; Try the most recent binary [from the PennMUSH download page](http://download.pennmush.org/Win32Binaries/)**
 
 **Note:** These instructions are for building PennMUSH on Windows using MSVC++ / MS VS.NET. If you're using a Unix emulation environment like Cygwin or Mingw, follow the instructions for [installing in Unix](InstallingUnix.md).
 
