@@ -58,12 +58,13 @@ and extract the archive, or [Clone PennMUSH's GIT repository](https://github.com
     * `--help`: See all options.
 
 > > Environment variables to customize search paths:
+> >     
+> >     CPPFLAGS=-I/path/to/extra/headers
+> >     LDFLAGS=-L/path/to/extra/libraries
+> >     CFLAGS=-Optimization and -Warning options.
+> >     
+> >     VAR=arg ... ./configure
 
-   CPPFLAGS=-I/path/to/extra/headers
-   LDFLAGS=-L/path/to/extra/libraries
-   CFLAGS=-Optimization and -Warning options.
-    
-    VAR=arg ... ./configure
 
 
 > > See hints/your-os.txt and hints/your-processor if present for more details and system-specific help, and [Installing with SQL Support](https://github.com/pennmush/pennmush/wiki/Installing-PennMUSH-with-SQL-Support) for help with detecting an SQL server.
