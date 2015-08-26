@@ -31,7 +31,7 @@ When installing using [Cygwin](http://www.cygwin.com) on Windows, you'll need th
 
 This is a brief overview of how to install PennMUSH on Unix, or in Unix-like environments (like [Cygwin](http://www.cygwin.com) or Mingw on Windows). More detailed instructions are below.
 
-  1. [Download PennMUSH](https://github.com/pennmush/pennmush/wiki/Downloads)and extract the archive, or [Clone PennMUSH's GIT repository](https://github.com/pennmush/pennmush/wiki/Get-PennMUSH-from-GIT)
+  1. [Download PennMUSH](https://github.com/pennmush/pennmush/wiki/Downloads) and extract the archive, or [Clone PennMUSH's GIT repository](https://github.com/pennmush/pennmush/wiki/Get-PennMUSH-from-GIT)
   1. cd to the new PennMUSH directory
   1. Run `./configure` or some variant
     * Under Cygwin, use `./configure --disable-info_slave --disable-ipv6`
