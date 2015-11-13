@@ -25,7 +25,7 @@ This is the easiest way to upgrade your source code if you're keeping up with pa
 
 To upgrade with patch files, get all the patch files for higher patchlevels than your current version. For example, if you're running 1.8.0p0 and the latest version is 1.8.0p4, you need patches 1-4.
 
-Patchfiles can be downloaded via the [Downloads tab](http://code.google.com/p/pennmush/wiki/Downloads?tm=2), with older patches currently available from http://ftp.pennmush.org/Source and usually named things like 1.8.0-patch02 (the patch from 1.8.0p1 to 1.8.0p2) or, in some cases, 1.7.6p16-1.8.0p0.patch (the patch from 1.7.6p16 to 1.8.0p0).
+Patchfiles can be downloaded from the PennMUSH download page at http://download.pennmush.org/Source/ and are usually named things like 1.8.0-patch02 (the patch from 1.8.0p1 to 1.8.0p2) or, in some cases, 1.7.6p16-1.8.0p0.patch (the patch from 1.7.6p16 to 1.8.0p0).
 
 Each patch file contains instructions at the top explaining how to apply it. **FOLLOW THESE!** Don't assume they're all the same. The options to use with the patch program change, and sometimes further steps are required.
 
