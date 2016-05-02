@@ -7,8 +7,8 @@ To install PennMUSH, you'll need:
   * A C compiler
   * Perl
   * The minimum development packages required to compile programs (Linux distributions that don't come with gcc in the base install often need a package named glibc-dev)
-  * The PCRE library and dev files (libpcre, libpcre-dev)
-  * OpenSSL, and dev files (openssl, openssl-dev)
+  * The PCRE library and dev files (libpcre, libpcre-dev). On FreeBSD, `pkg install pcre`
+  * OpenSSL, and dev files (openssl, openssl-dev). On FreeBSD, `pkg install openssl`
 
 When installing using [Cygwin](http://www.cygwin.com) on Windows, you'll need the following packages (and their dependancies), as well as the default packages included in Cygwin:
   * binutils
@@ -35,6 +35,7 @@ This is a brief overview of how to install PennMUSH on Unix, or in Unix-like env
   1. cd to the new PennMUSH directory
   1. Run `./configure` or some variant
     * Under Cygwin, use `./configure --disable-info_slave --disable-ipv6`
+    * On FreeBSD, you may need to use `env CFLAGS="-I/usr/local/include -L/usr/local/lib" ./configure`
   1. Run `make update`, to build options.h and copy the .cnf option files
   1. Run `make install`
   1. Set the MUSH options in mush.cnf
