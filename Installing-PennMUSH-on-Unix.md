@@ -12,8 +12,8 @@ To install PennMUSH, you'll need:
 
 When installing using [Cygwin](http://www.cygwin.com) on Windows, you'll need the following packages (and their dependancies), as well as the default packages included in Cygwin:
   * binutils
-  * gcc
   * gcc-core
+  * libcrypt-devel
   * make
   * openssl
   * openssl-devel
@@ -22,7 +22,7 @@ When installing using [Cygwin](http://www.cygwin.com) on Windows, you'll need th
   * gnupg
   * patch
   * pcre
-  * libpcre0
+  * libpcre1
   * libpcre-devel
   * gettext-devel (if running a translated copy)
   * git (if you want to [Install PennMUSH from GIT](https://github.com/pennmush/pennmush/wiki/Get-PennMUSH-from-GIT))
