@@ -26,6 +26,7 @@ When installing using [Cygwin](http://www.cygwin.com) on Windows, you'll need th
   * libpcre-devel
   * gettext-devel (if running a translated copy)
   * git (if you want to [Install PennMUSH from GIT](https://github.com/pennmush/pennmush/wiki/Get-PennMUSH-from-GIT))
+  * ed (if you want @config/save)
 
 ## Overview ##
 
