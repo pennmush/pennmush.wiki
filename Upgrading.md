@@ -39,17 +39,18 @@ Up until 1.8.2p5, all PennMUSH installs unpacked into a directory called `pennmu
 
 All of the steps below should be taken before running ./configure for the new version:
 
-### options.h and game/\*.cnf ###
+### game/\*.cnf ###
 
-You can copy the options.h file and game/mush.cnf file from your old version to the new version. The `make update` command (run after configure) will compare your files with the newly distributed ones and tell you about options that have been added or removed. If you have any options defined that the new version doesn't recognize, you'll be asked if you want to retain them (which is safe).
+You can copy game/mush.cnf file from your old version to the new version. The `make update` command (run after configure) will compare your mush.cnf with the newly distributed mushcnf.dst and tell you about options that have been added or removed. If you have any options defined that the new version doesn't recognize, you'll be asked if you want to retain them (which is safe).
 
 If your mush.cnf file is called something else, copy it to mush.cnf in pennmush/game anyway, since that's the file that gets updated. Then make a link to that file called whatever.cnf if you want to use that.
 
-If you've modified the restart script, you'll have to decide if your modified script is still appropriate, or modify a copy of the distributed game/restart script as you like it. it is highly recommended that you copy restart to a second file, called something
-like restart.local, and modify and use it instead of the stock restart script to reduce conflicts when patching.
+If you've modified the restart script, you'll have to decide if your modified script is still appropriate, or modify a copy of the distributed game/restart script as you like it. it is highly recommended that you copy restart to a second file, called something like restart.local, and modify and use it instead of the stock restart script to reduce conflicts when patching.
 
 You can also copy your old game/access.cnf, game/names.cnf, and game/txt/\*.txt files into the appropriate locations. You may wish to do the same thing for game/restrict.cnf and game/alias.cnf, but you should compare them to the new versions, as restrictions and aliases that may formerly have been compiled into the server may now be
 specified in the .cnf files instead.
+
+Older versions of PennMUSH had some compile-time options in options.h, but since PennMUSH 1.8.6p1, they've all been moved to run-time options (in mush.cnf). options.h is now used only for hardcode hacks.
 
 ### src/\*local.c ###
 
