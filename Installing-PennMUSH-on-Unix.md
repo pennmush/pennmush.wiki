@@ -36,7 +36,7 @@ This is a brief overview of how to install PennMUSH on Unix, or in Unix-like env
   1. Run `./configure` or some variant
     * Under Cygwin, use `./configure --disable-info_slave --disable-ipv6`
     * On FreeBSD, you may need to use `env CFLAGS="-I/usr/local/include -L/usr/local/lib" ./configure`
-  1. Run `make update`, to build options.h and copy the .cnf option files
+  1. Run `make update`, to create or update the \*.cnf option files from the \*cnf.dst files
   1. Run `make install`
   1. Set the MUSH options in mush.cnf
   1. Edit the `GAMEDIR` line in the restart script, if necessary
@@ -70,7 +70,7 @@ and extract the archive, or [Clone PennMUSH's GIT repository](https://github.com
 
 > > See hints/your-os.txt and hints/your-processor if present for more details and system-specific help, and [Installing with SQL Support](https://github.com/pennmush/pennmush/wiki/Installing-PennMUSH-with-SQL-Support) for help with detecting an SQL server.
   1. Run `make update`.
-    * If `make update` doesn't work on your system, you can manually copy options.h.dist to options.h, and alter these options as needed. Also, copy all the game/`*`cnf.dst files to game/`*`.cnf
+    * If `make update` doesn't work on your system, you can manually copy all the game/\*cnf.dst files to game/\*.cnf
   1. Do a `make install`. This will build all the necessary files, and set up some symbolic links for the restart script.  You may receive a few compilation warnings, which can generally be ignored.
   1. Set the MUSH options in mush.cnf
 
