@@ -12,7 +12,7 @@ Here's the details:
 
 If you've got perl on your system, `compose.sh` will also call `index-files.pl` to make a `help index` entry which lists all your help entries. The file `hlp/index.hlp` contains this index, and is overwritten each time the index is built. Don't use it for your own content!
 
-So, if you want to add your own news entries, make a file called `nws/local.nws` and put 'em there. Or maybe organize it into parts: `nws/theme.nws`, `nws/code.nws, etc. Don't `edit news.txt`, `help.txt`, etc. directly or those changes will be lost.
+So, if you want to add your own news entries, make a file called `nws/local.nws` and put 'em there. Or maybe organize it into parts: `nws/theme.nws`, `nws/code.nws`, etc. Don't `edit news.txt`, `help.txt`, etc. directly or those changes will be lost.
 
 Files distributed with PennMUSH always begin with "penn", so don't start your files with that.
 
