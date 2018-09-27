@@ -35,8 +35,8 @@ This is a brief overview of how to install PennMUSH on Unix, or in Unix-like env
   1. [Download PennMUSH](https://github.com/pennmush/pennmush/wiki/Downloads) and extract the archive, or [Clone PennMUSH's GIT repository](https://github.com/pennmush/pennmush/wiki/Get-PennMUSH-from-GIT)
   1. cd to the new PennMUSH directory
   1. Run `./configure` or some variant
-    * Under Cygwin, use `./configure --disable-info_slave --disable-ipv6`
-    * On FreeBSD, you may need to use `env CFLAGS="-I/usr/local/include -L/usr/local/lib" ./configure`
+     * Under Cygwin, use `./configure --disable-info_slave --disable-ipv6`
+     * On FreeBSD, you may need to use `env CFLAGS="-I/usr/local/include -L/usr/local/lib" ./configure`
   1. Run `make update`, to create or update the \*.cnf option files from the \*cnf.dst files
   1. Run `make install`
   1. Set the MUSH options in mush.cnf
