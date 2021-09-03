@@ -23,6 +23,11 @@ Starting a new game using a copy of PennMUSH from GIT is simple:
   1. Build and compile the pennmush-git checkout, selecting the options you like: `cd pennmush-git ; ./configure ; make update all install`
   1. Edit `game/mush.cnf` to set your desired options
   1. Start the MUSH: `game/restart`
+  1. If you keep getting a "I don't see /home/game/pennmush-git/game/netmush. Did you remember to make install?" error, try the following steps instead.
+  1. Check out a copy of PennMUSH: `git clone https://github.com/pennmush/pennmush.git pennmush-git`
+  1. Build and compile the pennmush-git checkout, selecting the options you like: `cd pennmush-git ; ./configure --without-mysql ; make update all install`
+  1. Edit `game/mush.cnf` to set your desired options
+  1. Start the MUSH: `game/restart`
 
 # Existing Games #
 If you have an existing game, either using a downloaded copy of PennMUSH or running from the now-defunct Google Code SVN Repository, changing to GIT is quite straight-forward:
